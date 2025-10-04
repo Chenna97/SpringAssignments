@@ -1,0 +1,16 @@
+package com.shristi.constr;
+
+import org.springframework.stereotype.Component;
+
+@Component
+public class Student {
+	
+	private String studentName;
+	private String studentId;
+	private String city;
+	private  Department department ;
+	
+	
+	
+
+}

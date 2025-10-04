@@ -1,0 +1,7 @@
+student.studentName=Chennakesava;
+student.studentId=101;
+student.city=Ananthapur;
+student.department.depId=1;
+student.department.deptName=CSE;
+student.department.deptHead=Trupti;
+

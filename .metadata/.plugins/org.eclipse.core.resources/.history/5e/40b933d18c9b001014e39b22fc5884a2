@@ -1,0 +1,11 @@
+package com.shristi.constr;
+
+public class Department {
+	
+	private int  depId;
+	private String deptName;
+	private String deptHead ;
+	
+	
+
+}
